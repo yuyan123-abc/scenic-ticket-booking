@@ -30,7 +30,7 @@ public class ReservationDAO {
              PreparedStatement ps = c.prepareStatement(sql)) {
             ps.setInt(1, ticketId);
             ps.setString(2, visitor);
-            ps.setDate(3, Date.valueOf(date));
+            ps.setDate(3, java.sql.Date.valueOf(date));
             ps.executeUpdate();
         }
     }
